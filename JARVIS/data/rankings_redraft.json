@@ -1,6 +1,6 @@
 {
   "meta": {
-    "scraped_at": "2026-11-28T18:01:18.070Z",
+    "scraped_at": "2026-11-29T18:36:08.174Z",
     "ktc_source": "https://keeptradecut.com/fantasy-rankings",
     "ecr_source": "https://api.fantasycalc.com/values/current?isDynasty=false&numQbs=2&numTeams=12&ppr=0.5",
     "market_weight": 0.6,
